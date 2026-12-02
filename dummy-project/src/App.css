@@ -1,27 +1,30 @@
+
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
+  background-color: #fff0f5;
 }
 
 h1 {
   text-align: center;
+  color: #c2185b;
 }
+
 .product-card {
-  background: white;
+  background: #ffffff;
   width: 350px;
   margin: 30px auto;
   padding: 25px;
   border-radius: 10px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  box-shadow: 0 3px 10px rgba(194, 24, 91, 0.2);
 }
 
 .product-card h2 {
-  color: #000000;
+  color: #ad1457;
 }
 
 .price {
   font-size: 20px;
-  color: green;
+  color: #e91e63;
   font-weight: bold;
 }
 
@@ -32,12 +35,13 @@ h1 {
 }
 
 .tag {
-  background: #ddd;
+  background: #f8bbd0;
+  color: #880e4f;
   padding: 7px 12px;
   border-radius: 5px;
 }
 
 .first-tag {
-  background: #007bff;
+  background: #c2185b;
   color: white;
 }
